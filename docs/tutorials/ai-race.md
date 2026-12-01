@@ -4,7 +4,7 @@
 
 ## Ready, Set, Race! @showdialog
 ![](https://studio.code.org/api/hour/begin_readysetrace.png)
-Step into the world of racing and see how data drives decisions on the track! Join the [Mercedes-AMG PETRONAS F1](https://www.mercedesamgf1.com) Team to practice your driving skills while collecting data to train an AI machine learning model.  Start your engines and get ready to race, Driven by STEM!
+Step into the world of racing and see how data drives decisions on the track! Join the [Mercedes-AMG PETRONAS F1](https://www.mercedesamgf1.com) Team to practice your driving skills while collecting data to train an AI machine learning model. Start your engines and get ready to race, Driven by STEM!
 
 ![Driven by STEM](/static/tutorials/ai-race/drivenbystem.png "Driven by STEM")
 
@@ -233,9 +233,9 @@ racing.setTeamLogo(img`
 racing.raceOnTrack(racing.Track.Birmingham, 1, racing.RaceDriver.AI)
 ```
 
-Drag a ``||racing: choose Mercedes car||`` block into the top of the ``||loops(noclick): on start||`` block
+Drag a ``||racing: choose Mercedes car||`` block into the top of the ``||loops(noclick): on start||`` block.
 
-Then drag a ``||racing: set team logo||`` block and drop after the after ``||racing(noclick): choose car||`` block
+Then drag a ``||racing: set team logo||`` block and drop after the after ``||racing(noclick): choose car||`` block.
 
 Click on the grey box in the ``||racing(noclick): set team logo||`` block to open the image editor and design your own team logo!
 
@@ -245,9 +245,9 @@ No race is complete without some exciting background music!
 
 ---
 
-Drag a ``||music: play song looping in background||`` block into the **top** of the ``||loops(noclick): on start||`` block
+Drag a ``||music: play song looping in background||`` block into the **top** of the ``||loops(noclick): on start||`` block.
 
-Then click on the blank **song** box to open the song composer
+Then click on the blank **song** box to open the song composer.
 
 ```blocks
 // @highlight
@@ -300,7 +300,7 @@ racing.raceOnTrack(racing.Track.Birmingham, 1, racing.RaceDriver.AI)
 
 ## Set the player to race
 
-In the ``||racing: race on Birmingham for 1 lap||`` block, click on the ``||racing(noclick): AI||`` drop-down menu and select ``||racing(noclick): player||``
+In the ``||racing: race on Birmingham for 1 lap||`` block, click on the ``||racing(noclick): AI||`` drop-down menu and select ``||racing(noclick): player||``.
 
 ![as player](/static/tutorials/ai-race/asplayer.png "Race as player")
 
