@@ -367,6 +367,8 @@ Click ➡️**Next** at the end of the race.
 
 🎉 Great race! Did you or your AI Bot make it to the winner's podium? 🥇 Congratulations on training an AI racing bot! What did your data samples help it learn? What did it struggle with?
 
+Curious how your bot picks its next move? Look for **How the racing AI works** in the [Ready, Set, Race! Educator Guide](/tutorials/ai-race/ai-race-info).
+
 Discover how science, technology, engineering, and math come to life on the track, in the factory, and beyond with the [Driven by STEM full curriculum](https://www.drivenbystem.com).
 
 ![Winning Race](/static/tutorials/ai-race/driverwin.png "Winning the Race")
