@@ -40,7 +40,7 @@ By the end of this lesson, students will be able to:
 ## Key vocabulary
 
 - **Artificial Intelligence (AI)** - the ability of a computer or robot to appear to think and act like a human.
-- **Imitation Learning** - a type of machine learning where a model learns how to act from demonstrations, such as a player's driving examples.
+- **Imitation Learning** - a type of machine learning where a model learns how to act from demonstrations, such as a player's driving examples. This approach is widely used in robotics, autonomous driving, and control tasks.
 - **Training data** - information used to teach machine learning models how to recognize patterns, make predictions, or perform tasks.
 - **Model** - the part of the program that uses what it learned from training data to make a decision in a new situation.
 - **Training & Testing** - collecting data, training an AI model and testing it is an iterative process.  To get the best models students should expect to go through the process of training and testing multiple times.
