@@ -33,17 +33,45 @@ By the end of this lesson, students will be able to:
 - Describe the role of training data in an AI system, recognizing that their steering, acceleration, braking, and other driving actions become examples the AI learns from.
 - Interpret a visualization of training data, using the Memories chart to identify patterns
 - Make predictions about AI behavior based on its training data.
-- Train and test an AI model through an iterative process, observing its behavior and collecting additional training data to improve performance.
+- Train and test an AI model through an iterative process, observing its behavior and trying a new set of training examples to improve performance.
 - Evaluate how the quality and variety of training examples affect AI performance.
 - Investigate AI generalization by testing how a model trained through one set of experiences performs in different racing environments or on different tracks.
 
 ## Key vocabulary
 
 - **Artificial Intelligence (AI)** - the ability of a computer or robot to appear to think and act like a human.
-- **Imitation Learning** - a machine learning approach where AI agents acquire skills by mimicking expert behavior and demonstrations. This approach is widely used in robotics, autonomous driving, and control tasks.
+- **Imitation Learning** - a type of machine learning where a model learns how to act from demonstrations, such as a player's driving examples. This approach is widely used in robotics, autonomous driving, and control tasks.
 - **Training data** - information used to teach machine learning models how to recognize patterns, make predictions, or perform tasks.
-- **Training & Testing** - collecting data, training an AI model and testing it is an iterative process.  To get the best models students should expect to go through the process of training and testing multiple times.
-- **Prediction** - the ability of a computer to anticipate future events or trends by learning patterns from past data.
+- **Model** - the part of the program that uses what it learned from training data to make a decision in a new situation.
+- **Training & Testing** - collecting data, training an AI model and testing it is an iterative process.  To get the best models, students should expect to go through the process of training and testing multiple times.
+- **Prediction** - the model's answer for a new situation. In this game, it's deciding which controls to use next.
+
+## How the racing AI works
+
+**Why is this AI?** The bot learns how to drive from your examples. Instead of following a rule like "always brake at this corner," it looks for situations similar to the one it's in and uses your examples to decide what to do. Two players can teach it on the same track and get different driving behavior without changing any code. That's **imitation learning**, a kind of machine learning. It isn't generative AI.
+
+### What the bot records
+
+The game records examples about ten times a second while you're driving. It also records quick changes to the pedals, like a tap on the brake, that might fall between those samples. It skips time spent waiting at a stop. Each example is like a note that says, "Here's what was happening, and here's what you did."
+
+- **The situation:** How fast the car is going (forward or backward), whether it's on or off the road, and how far it is from the center. The game also checks which way the car is pointing compared with the road, how far it would need to turn to aim at a point ahead, and how the road bends nearby and farther ahead.
+- **Your action:** Whether you steered left, right, or didn't steer, and whether you accelerated, braked, reversed, or coasted.
+
+The **Memories** chart shows those examples by speed and how far left or right the car would need to turn to aim toward the road ahead. The colors show which action you took. The chart doesn't show everything the bot checks, such as whether the car was off the road.
+
+### How the bot chooses a move
+
+When the bot drives, it measures the same things about its own car. It looks up the five closest matches for steering and does a separate search for the five closest matches for the pedals. Each match votes for the action you took, and closer matches get a stronger vote. The two votes are separate so the bot can turn and brake at the same time. For steering, it pays extra attention to where the car is pointing. For the pedals, speed matters most.
+
+For example, if the bot approaches a bend quickly and your closest examples show you braking, it's likely to brake too. This method is called **weighted k-nearest neighbors**. The game code sets the rules for comparing situations and for how the car moves. The model stores your examples and uses them to pick the controls. It doesn't replay your lap, use a neural network, or call an online AI service to make its decisions.
+
+### What the bot can and can't learn
+
+The bot can copy mistakes, and it may struggle with tighter bends or off-road situations you didn't demonstrate. It can try a new track because it compares situations, not a list of positions on the original track. Watching or racing the bot doesn't teach it anything new; driving another teaching lap replaces the previous examples.
+
+**Try it:** Teach one lap without braking much and watch the bot at a corner. Then teach another lap on the same track, braking before that corner, and compare what the bot does. The code and track stay the same; only the training examples change.
+
+Want to see the code? [Read the model on GitHub](https://github.com/riknoll/racing/blob/v0.2.1/ai/driver.ts).
 
 ## CSTA Standards Alignment
 
