@@ -43,18 +43,18 @@ By the end of this lesson, students will be able to:
 - **Imitation Learning** - a type of machine learning where a model learns how to act from demonstrations, such as a player's driving examples. This approach is widely used in robotics, autonomous driving, and control tasks.
 - **Training data** - information used to teach machine learning models how to recognize patterns, make predictions, or perform tasks.
 - **Model** - the part of the program that uses what it learned from training data to make a decision in a new situation.
-- **Training & Testing** - collecting data, training an AI model and testing it is an iterative process.  To get the best models students should expect to go through the process of training and testing multiple times.
-- **Prediction** - the model's answer for a new situation. In this game, it's which controls to use next.
+- **Training & Testing** - collecting data, training an AI model and testing it is an iterative process.  To get the best models, students should expect to go through the process of training and testing multiple times.
+- **Prediction** - the model's answer for a new situation. In this game, it's deciding which controls to use next.
 
 ## How the racing AI works
 
-**Why is this AI?** The bot learns how to drive from your examples. Instead of following a rule like "always brake at this corner," it looks for situations like the one it's in and uses your examples to decide what to do. Two players can teach it on the same track and get different driving behavior without changing any code. That's **imitation learning**, a kind of machine learning. It isn't generative AI.
+**Why is this AI?** The bot learns how to drive from your examples. Instead of following a rule like "always brake at this corner," it looks for situations similar to the one it's in and uses your examples to decide what to do. Two players can teach it on the same track and get different driving behavior without changing any code. That's **imitation learning**, a kind of machine learning. It isn't generative AI.
 
 ### What the bot records
 
 The game records examples about ten times a second while you're driving. It also records quick changes to the pedals, like a tap on the brake, that might fall between those samples. It skips time spent waiting at a stop. Each example is like a note that says, "Here's what was happening, and here's what you did."
 
-- **The situation:** How fast the car is going (forward or backward), whether it's off the road, and how far it is from the center. The game also checks which way the car is pointing compared with the road, how far it would need to turn to aim at a point ahead, and how the road bends nearby and farther ahead.
+- **The situation:** How fast the car is going (forward or backward), whether it's on or off the road, and how far it is from the center. The game also checks which way the car is pointing compared with the road, how far it would need to turn to aim at a point ahead, and how the road bends nearby and farther ahead.
 - **Your action:** Whether you steered left, right, or didn't steer, and whether you accelerated, braked, reversed, or coasted.
 
 The **Memories** chart shows those examples by speed and how far left or right the car would need to turn to aim toward the road ahead. The colors show which action you took. The chart doesn't show everything the bot checks, such as whether the car was off the road.
