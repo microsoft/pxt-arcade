@@ -4,7 +4,8 @@
 
 ## Ready, Set, Race! @showdialog
 ![](https://studio.code.org/api/hour/begin_readysetrace.png)
-Step into the world of racing and see how data drives decisions on the track! Join the [Mercedes-AMG PETRONAS F1](https://www.mercedesamgf1.com) Team to practice your driving skills while collecting data to train an AI machine learning model. Start your engines and get ready to race, Driven by STEM!
+Step into the world of racing and see how data drives decisions on the track! Join the <a target="_blank" rel="nofollow noopener" href="https://www.mercedesamgf1.com">Mercedes-AMG PETRONAS F1</a>
+ Team to practice your driving skills while collecting data to train an AI machine learning model. Start your engines and get ready to race, Driven by STEM!
 
 ![Driven by STEM](/static/tutorials/ai-race/drivenbystem.png "Driven by STEM")
 
@@ -369,7 +370,7 @@ Click ➡️**Next** at the end of the race.
 
 Curious how your bot picks its next move? Look for **How the racing AI works** in the [Ready, Set, Race! Educator Guide](/tutorials/ai-race/ai-race-info).
 
-Discover how science, technology, engineering, and math come to life on the track, in the factory, and beyond with the [Driven by STEM full curriculum](https://www.drivenbystem.com).
+Discover how science, technology, engineering, and math come to life on the track, in the factory, and beyond with the <a target="_blank" rel="nofollow noopener" href="https://www.drivenbystem.com">Driven by STEM full curriculum</a>.
 
 ![Winning Race](/static/tutorials/ai-race/driverwin.png "Winning the Race")
 
