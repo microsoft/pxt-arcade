@@ -34,7 +34,15 @@
     "editor": "py",
     "cardType": "tutorial"
   }]
-}, {
+},{
+  "name": "Ready, Set, Race!",
+  "description": "Step into the world of racing and see how data drives decisions on the track!",
+  "url": "/tutorials/ai-race",
+  "cardType": "tutorial",
+  "searchTerms": ["Tutorial","Curriculum","Racing", "AI"],
+  "imageUrl": "/static/tutorials/ai-race/image.png",
+  "largeImageUrl": "/static/tutorials/ai-race.png"
+},{
   "name": "Mission to Hubble",
   "description": "Help Scott Kelly reach the Hubble!",
   "url": "https://forms.codeninjas.com/back-to-school-game-building-session/?utm-source=makecode&utm_medium=partner&utm_campaign=bts_gbs",
