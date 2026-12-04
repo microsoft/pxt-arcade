@@ -33,5 +33,5 @@
     "dalDTS": {
         "corePackage": "../core---samd"
     },
-    "experimentalHw": true
+    "hideHwVariantCard": true
 }
