@@ -2,7 +2,383 @@
     "rules": {
         "path": "/static/gamejam/jams/critters/rules.md"
     },
-    "featured": [],
+    "featured": [
+        {
+            "id": "_WfsKde0Wugat",
+            "title": "SUPER ROLLIE POLLIE",
+            "author": "ILikeBlockCode"
+        },
+        {
+            "id": "_H9Y7fULPMg9E",
+            "title": "BEES, BEES, BEES, BEES!",
+            "author": "MarkyMarcus & TommyPatrick"
+        },
+        {
+            "id": "_2Joha67tLR56",
+            "title": "fishing tiles",
+            "author": "go fish"
+        },
+        {
+            "id": "_ceE6Ci57e12J",
+            "title": "Faheem critterjam",
+            "author": "Critterjam"
+        },
+        {
+            "id": "_A5RdqX6c9btc",
+            "title": "Ant Kingdom by Aouky",
+            "author": "Aouky"
+        },
+        {
+            "id": "_bwvagpE0Hbo8",
+            "title": "Beetle Blast!",
+            "author": "Rugdar the mage"
+        },
+        {
+            "id": "_R52LUd719XhE",
+            "title": "Critters: the horrer",
+            "author": "RGBH"
+        },
+        {
+            "id": "_apabjr33CV07",
+            "title": "DuckRun: Turtleland",
+            "author": "CatInTheTunnel"
+        },
+        {
+            "id": "_C9KUeP72t659",
+            "title": "puzzlea",
+            "author": "sean r"
+        },
+        {
+            "id": "_HVWazeRVW5v6",
+            "title": "patato",
+            "author": "sean r"
+        },
+        {
+            "id": "_WWKPFk5et5Ra",
+            "title": "Stack'em Smurfs",
+            "author": "m0urito.10"
+        },
+        {
+            "id": "_8Lt7VdXe0MMf",
+            "title": "Free my Valentine",
+            "author": "m0urito.10"
+        },
+        {
+            "id": "_Pfega40F4iTU",
+            "title": "Ant Commander",
+            "author": "BluePikmin"
+        },
+        {
+            "id": "_EHyEJp87fDYH",
+            "title": "Ant Kingdom Adventure",
+            "author": "Aoukyzo"
+        },
+        {
+            "id": "_UMzRcv6b1fVJ",
+            "title": "lorax meme3",
+            "author": "CatLovr3000"
+        },
+        {
+            "id": "_Fsuex7J1xcYL",
+            "title": "HUNTSMAN",
+            "author": "Jondog99"
+        },
+        {
+            "id": "_47Fh5vXqxfwi",
+            "title": "Under Turtle",
+            "author": "Nicholas R."
+        },
+        {
+            "id": "_Y75hkAd7P5wA",
+            "title": "Garden Shrink",
+            "author": "LazerTag2"
+        },
+        {
+            "id": "_X4FHprhy4Dw6",
+            "title": "Slimite | A Sticky Slime Platformer",
+            "author": "loka.lisa"
+        },
+        {
+            "id": "_itcfP9AmEhjH",
+            "title": "Buzzy's Honey Hunt",
+            "author": "CikHanum"
+        },
+        {
+            "id": "_9J94y16sw7AY",
+            "title": ">_BUGG",
+            "author": "ChimbroDaPro"
+        },
+        {
+            "id": "_L3whHbi7g0AL",
+            "title": "Fighter jet",
+            "author": "Firebolt_15"
+        },
+        {
+            "id": "_WtdcyxJ47ckH",
+            "title": "Bug Game",
+            "author": "offtopic"
+        },
+        {
+            "id": "_XuEWoxc0fMUu",
+            "title": "Crawler",
+            "author": "hot_labba316"
+        },
+        {
+            "id": "_URE1xtU40Lr5",
+            "title": "Eat To Grow",
+            "author": "TA Irfan"
+        },
+        {
+            "id": "_ceE6Ci57e12J",
+            "title": "Mayank",
+            "author": "Hwhehehenn3n3"
+        },
+        {
+            "id": "_HTYcePCXKAHA",
+            "title": "Monkey Jungle Adventure",
+            "author": "Mohammad"
+        },
+        {
+            "id": "_Fvu8cR7uth4H",
+            "title": "Sting Dodger",
+            "author": "Chanda Panda"
+        },
+        {
+            "id": "_hWjdsYfqH554",
+            "title": "save the spiders",
+            "author": "YanrayXD"
+        },
+        {
+            "id": "_MPCauy1oj3hE",
+            "title": "Chicken and birds",
+            "author": "Jayden"
+        },
+        {
+            "id": "_aU59q6iyi01b",
+            "title": "catsearch",
+            "author": "CatLovr3000"
+        },
+        {
+            "id": "_Aa0d6kDCHbFa",
+            "title": "Critter Creep",
+            "author": "Mr. John"
+        },
+        {
+            "id": "_L9F3bXPfgVH8",
+            "title": "And More Ants",
+            "author": "Muhammad H."
+        },
+        {
+            "id": "_WxjT4VHfT9gr",
+            "title": "Critter Hop: Skybound",
+            "author": "TA NORIZAM"
+        },
+        {
+            "id": "_6k2FoCCoohWF",
+            "title": "Little Green Men",
+            "author": "I Got Abducted by Aliens"
+        },
+        {
+            "id": "_dHgbKXhhmXHR",
+            "title": "Fully block coded 3d platformer",
+            "author": "3d is cool"
+        },
+        {
+            "id": "_0aPDxuHqTVaq",
+            "title": "wierd world 1 the age of mutation",
+            "author": "@samusfan"
+        },
+        {
+            "id": "_Db3e4qARpHeR",
+            "title": "SHREW'S A CROWD",
+            "author": "BLADEr"
+        },
+        {
+            "id": "_d0UMWxV2z8CF",
+            "title": "Critters dinner",
+            "author": "Chris"
+        },
+        {
+            "id": "_6ThXig4xDiuF",
+            "title": "War of bugs",
+            "author": "Green_Lizard"
+        },
+        {
+            "id": "_0iJ9Rkc1mRWU",
+            "title": "Pixie Land",
+            "author": "Acron80"
+        },
+        {
+            "id": "_RAxUWdT2PAcW",
+            "title": "Space Ant",
+            "author": "RoboVacDev"
+        },
+        {
+            "id": "_aLD8qwLyga56",
+            "title": "how a blue ladybug earns world domination v1.8",
+            "author": "GooberDonut83"
+        },
+        {
+            "id": "_KwcXTwdyYasv",
+            "title": "Night Critter collector",
+            "author": "Breadpun"
+        },
+        {
+            "id": "_5Uf8W0DdECUL",
+            "title": "Fairy Penguin Simulator",
+            "author": "/Penguin Master33"
+        },
+        {
+            "id": "_CVU5tKUomRkj",
+            "title": "The Tortoise and the Hare",
+            "author": "Joanne"
+        },
+        {
+            "id": "_CotE73HxY3CV",
+            "title": "Dungeons",
+            "author": "Ar17hieus"
+        },
+        {
+            "id": "_E9JJfyAAC8mu",
+            "title": "Untitled",
+            "author": "Anonymous"
+        },
+        {
+            "id": "_4oeeCu6m1Am3",
+            "title": "Last Ember",
+            "author": "\"Mek- The- Last - Ember\""
+        },
+        {
+            "id": "_PD4ef1gPihum",
+            "title": "Sammy Gold Rush - Lode Runner Rules",
+            "author": "Jerry Lv"
+        },
+        {
+            "id": "_Y01WbsV4mUyV",
+            "title": "Lil Monkey Only Up",
+            "author": "Anonymous"
+        },
+        {
+            "id": "_FvP6wuJKLD4V",
+            "title": "Bugs",
+            "author": "Sword_Studios"
+        },
+        {
+            "id": "_0PXFfCAAU3Pa",
+            "title": "steal critter run",
+            "author": "Isaac"
+        },
+        {
+            "id": "_94P20mChj73c",
+            "title": "flappy bird",
+            "author": "Maxlnventor"
+        },
+        {
+            "id": "_LCxc9D2mDgdP",
+            "title": "Blazing",
+            "author": "Zeeshan A."
+        },
+        {
+            "id": "_aWXJ01KFAdrk",
+            "title": "The Turtle Crown",
+            "author": "BraveNewt48"
+        },
+        {
+            "id": "_1Tkg189aMbjX",
+            "title": "Le' BloB",
+            "author": "ipanowskii"
+        },
+        {
+            "id": "_WF104XY6cCdm",
+            "title": "Feather Quest!",
+            "author": "Rune"
+        },
+        {
+            "id": "_168ak70sc4xY",
+            "title": "Buggo",
+            "author": "FixIt Game Studio"
+        },
+        {
+            "id": "_f08C8F3rb0eu",
+            "title": "Critter Clash",
+            "author": "ScriptScraper"
+        },
+        {
+            "id": "_dcUaCM5f7MWF",
+            "title": "Bees in the way",
+            "author": "Pierre P."
+        },
+        {
+            "id": "_31DUTuDc38hv",
+            "title": "Battle of the Bugs",
+            "author": "Lucky13"
+        },
+        {
+            "id": "_Yz3TWzKt13oa",
+            "title": "Roly Citadel",
+            "author": "fefe"
+        },
+        {
+            "id": "_6XhHeW5VYPfh",
+            "title": "EXTERMINATORS : MakeCode (Demo)",
+            "author": "Ribbit4084"
+        },
+        {
+            "id": "_Ts005uCqq7UT",
+            "title": "Ant Smasher",
+            "author": "Mister-Mem"
+        },
+        {
+            "id": "_41f1Lb8dFR8A",
+            "title": "L!fe",
+            "author": "Pikoi"
+        },
+        {
+            "id": "_giLPo40TRbHq",
+            "title": "Warped Wilds",
+            "author": "SATURN / JtSpeedRun"
+        },
+        {
+            "id": "_dDDhHD397cmH",
+            "title": "Critterfall",
+            "author": "TA Amirul F."
+        },
+        {
+            "id": "_RhMaHMeKcEqV",
+            "title": "The Silent Fly",
+            "author": "Aisyemon"
+        },
+        {
+            "id": "_WrscdtYUvLYt",
+            "title": "Queen Wrath",
+            "author": "Ahmad M.:Todak Academy"
+        },
+        {
+            "id": "_hzyPh8VL4Lri",
+            "title": "CRITTER SUMO - REEDBELL TOWER",
+            "author": "Epi"
+        },
+        {
+            "id": "_Xr7V0CApkbJv",
+            "title": "Spider: Out from Water Spout",
+            "author": "Wawa"
+        },
+        {
+            "id": "_gxiKq1Wjxiw5",
+            "title": "AKH TODAK ACAD",
+            "author": "AKH_TODAK_ACADEMY_BOY"
+        },
+        {
+            "id": "_ETiCaADACide",
+            "title": "CRITTER KINGDOM",
+            "author": "Todak Academy - Hafifi"
+        },
+        {
+            "id": "_3XbFz6Kjkh7d",
+            "title": "Beetle Courier",
+            "author": "Saiii"
+        }
+    ],
     "start": "2026-10-1 00:00:01 GMT-0700",
     "end": "2026-11-30 23:59:59 GMT-0700"
 }
