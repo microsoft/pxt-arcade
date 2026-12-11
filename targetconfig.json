@@ -102,6 +102,9 @@
                 "preferred": true,
                 "tags": [ "Game UI", "Graphics" ]
             },
+            "alricgael/gravity": {
+                "tags": [ "Sprites", "Gameplay" ]
+            },
             "code-ninjas-home-office/game-building-session-tutorials": {
                 "tutorial" : true
             },
