@@ -2,24 +2,22 @@
 
 Join us in celebrating Computer Science Education Week by playing, designing, and coding your very own retro arcade games!
 
-## New for 2025
+## Activities
 
 ```codecard
 [
+    {
+        "name": "Ready, Set, Race!",
+        "description": "Step into the world of racing and see how data drives decisions on the track!",
+        "url": "https://arcade.makecode.com/#tutorial:/tutorials/ai-race",
+        "imageUrl": "/static/tutorials/ai-race/image.png"
+    },
     {
         "name": "Bug Arena",
         "description": "Code your own AI Bug and battle others in this Hour of AI challenge",
         "url": "https://arcade.makecode.com/--skillmap#bug",
         "imageUrl": "/static/skillmap/bug-arena/game.gif"
-    }
-]
-```
-
-## Previous Activities
-
-
-```codecard
-[
+    },
     {
         "name": "Snack Chase",
         "description": "Code a snack chase game with characters from Lyla in the Loop on PBS KIDS",
