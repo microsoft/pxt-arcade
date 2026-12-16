@@ -2,7 +2,7 @@
 
 This directory contains GitHub Copilot configuration for the MakeCode Arcade multi-repository workspace.
 
-## � Configuration Files
+## 🛠 Configuration Files
 
 - **`copilot-instructions.md`**: Comprehensive instructions for GitHub Copilot covering multi-repository development, coding guidelines, and best practices
 
